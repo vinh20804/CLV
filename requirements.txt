@@ -1,0 +1,12 @@
+torch
+torchvision
+torchaudio
+whisperx @ git+https://github.com/m-bain/whisperX.git
+ffmpeg-python
+undetected-chromedriver
+selenium
+openai
+pyperclip
+pandas
+openpyxl
+python-dotenv
